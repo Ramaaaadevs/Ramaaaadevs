@@ -18,7 +18,7 @@ $ cat roles.txt
   Software Developer Intern @ LPMPP ITERA  |  Ex-IT Intern @ PT KAI
 
 $ cat interests.txt
-  Data Science  |  Backend & Fullstack Web  |  Machine Learning  |  Linux Systems
+  Data Science  |  Fullstack Web  |  Machine Learning  |  Linux Systems
 
 $ uname -a
   Ubuntu 24.04 LTS  |  GNOME  |  Wayland  |  Windows 11
